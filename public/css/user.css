@@ -1,0 +1,474 @@
+/* ==============================================
+   USER PAGES — public/css/user.css
+   ============================================== */
+
+/* ================================================
+   NAVBAR USER DROPDOWN
+   ================================================ */
+.navbar-user-menu {
+    position: relative;
+}
+
+.navbar-user-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 6px 12px 6px 6px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    transition: box-shadow 0.2s;
+    position: relative;
+}
+
+.navbar-user-btn:hover {
+    box-shadow: 0 2px 10px rgba(233,30,99,0.15);
+}
+
+.navbar-avatar {
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e91e63, #c2185b);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}
+
+.navbar-username {
+    max-width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.navbar-notif-badge {
+    position: absolute;
+    top: -4px;
+    right: 20px;
+    background: #e91e63;
+    color: #fff;
+    font-size: 0.6rem;
+    font-weight: 800;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    border: 2px solid #f8c8d8;
+}
+
+.navbar-chevron {
+    font-size: 0.7rem;
+    color: #aaa;
+}
+
+/* Dropdown */
+.navbar-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    min-width: 220px;
+    overflow: hidden;
+    z-index: 999;
+    border: 1px solid #f5e6ec;
+}
+
+.navbar-dropdown.open { display: block; }
+
+.navbar-dropdown-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #fff8f9;
+}
+
+.dropdown-avatar {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e91e63, #c2185b);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.dropdown-name {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.dropdown-email {
+    font-size: 0.72rem;
+    color: #aaa;
+    margin-top: 2px;
+}
+
+.navbar-dropdown-divider {
+    height: 1px;
+    background: #fce4ec;
+    margin: 0;
+}
+
+.navbar-dropdown-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    font-size: 0.875rem;
+    color: #444;
+    text-decoration: none;
+    transition: background 0.15s;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 8px;
+}
+
+.navbar-dropdown-item:hover { background: #fff5f7; color: #e91e63; }
+
+.navbar-dropdown-logout { color: #e91e63; }
+.navbar-dropdown-logout:hover { background: #fce4ec; }
+
+.dropdown-badge {
+    background: #e91e63;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+/* ================================================
+   MY BOOKINGS PAGE
+   ================================================ */
+.my-bookings-page {
+    min-height: calc(100vh - 64px);
+    background: #fdf4f7;
+    padding: 48px 24px 140px;
+}
+
+.my-bookings-page {
+    padding-top: 100px;
+}
+
+.my-bookings-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.my-bookings-header {
+    margin-bottom: 32px;
+}
+
+.my-bookings-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 9px;
+}
+
+.my-bookings-sub {
+    color: #888;
+    font-size: 1.0rem;
+}
+
+/* ================================================
+   EMPTY STATE MY BOOKINGS
+================================================ */
+
+.bookings-empty {
+    min-height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* tengah vertikal */
+    align-items: center;     /* tengah horizontal */
+    text-align: center;
+}
+
+.bookings-empty-icon {
+    font-size: 80px !important;
+}
+
+.bookings-empty p {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+}
+
+.btn-to-event {
+    font-size: 15px !important;
+    padding: 20px 50px !important;
+}
+
+.bookings-empty {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+
+/* ================================================
+   NOTIFIKASI
+   ================================================ */
+.notif-section {
+    margin-bottom: 36px;
+}
+
+.notif-section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 14px;
+}
+
+.notif-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.notif-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid #fce4ec;
+    position: relative;
+    transition: box-shadow 0.2s;
+}
+
+.notif-item:hover { box-shadow: 0 4px 16px rgba(233,30,99,0.08); }
+.notif-item.is-read { opacity: 0.65; }
+
+.notif-item--success { border-left: 4px solid #10b981; }
+.notif-item--rejected { border-left: 4px solid #ef4444; }
+.notif-item--info { border-left: 4px solid #3b82f6; }
+
+.notif-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+
+.notif-body { flex: 1; min-width: 0; }
+
+.notif-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+
+.notif-message {
+    font-size: 0.825rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.notif-time {
+    font-size: 0.72rem;
+    color: #bbb;
+    margin-top: 6px;
+}
+
+.notif-dot{
+    display:inline-block;
+    width:10px;
+    height:10px;
+    background:#ff2d55;
+    border-radius:50%;
+    margin-left:8px;
+}
+
+
+/* ================================================
+   BOOKING CARDS
+   ================================================ */
+.bookings-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.booking-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid #fce4ec;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.booking-card--confirmed { border-color: #a7f3d0; }
+.booking-card--rejected  { border-color: #fecaca; }
+
+.booking-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #fdf4f7;
+    background: #fff8f9;
+}
+
+.booking-card__type {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.booking-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.booking-status--pending   { background: #fffbeb; color: #92400e; }
+.booking-status--confirmed { background: #ecfdf5; color: #065f46; }
+.booking-status--rejected  { background: #fef2f2; color: #991b1b; }
+
+.booking-card__body { padding: 18px 20px; }
+
+.booking-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.booking-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.booking-info-label {
+    font-size: 0.72rem;
+    color: #aaa;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.booking-info-value {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.booking-message {
+    padding-top: 12px;
+    border-top: 1px solid #fdf4f7;
+    margin-top: 4px;
+}
+
+.booking-message p {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.booking-confirmed-banner {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: #ecfdf5;
+    border-radius: 10px;
+    color: #065f46;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    border: 1px solid #a7f3d0;
+}
+
+.booking-rejected-banner {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: #fef2f2;
+    border-radius: 10px;
+    color: #991b1b;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    border: 1px solid #fecaca;
+}
+
+.booking-card__footer {
+    padding: 10px 20px;
+    border-top: 1px solid #fdf4f7;
+    background: #fafafa;
+}
+
+.booking-time {
+    font-size: 0.72rem;
+    color: #ccc;
+}
+
+/* Empty state */
+.bookings-empty {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    border-radius: 16px;
+    border: 1px dashed #f8bbd0;
+}
+
+.bookings-empty-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.bookings-empty p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.btn-to-event {
+    display: inline-block;
+    padding: 10px 24px;
+    background: linear-gradient(135deg, #e91e63, #c2185b);
+    color: #fff;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(233,30,99,0.25);
+    transition: opacity 0.2s;
+}
+
+.btn-to-event:hover { opacity: 0.88; }
+
+/* ================================================
+   RESPONSIVE
+   ================================================ */
+@media (max-width: 480px) {
+    .booking-info-grid { grid-template-columns: 1fr; }
+    .my-bookings-page  { padding: 28px 16px 60px; }
+    .navbar-username   { display: none; }
+}
